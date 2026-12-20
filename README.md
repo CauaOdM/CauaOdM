@@ -14,20 +14,28 @@ Computer Engineering student at **Insper**, focused on software engineering, AI 
 - **Insper:** Bachelor's degree in Computer Engineering, in progress.
 - **Clearway — Insper × Trinity College Dublin:** International collaboration applying Design Thinking to urban logistics and sustainable mobility.
 
-## Skills
+## Skills & language mix
 
-**Software:** Python, Java, JavaScript, REST APIs, Fast API, Git
-
-**AI & data:** LLM applications, RAG, LangChain, ChromaDB, analytics, statistics
-
-**Other:** ROS 2, computer vision, automation, user research with eye tracking
-
-## Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=CauaOdM&layout=pie&langs_count=5&card_width=360&hide_title=true&bg_color=0D1117&title_color=E50505&text_color=FFFFFF&hide_border=true" width="360" alt="Language distribution across public repositories" />
-</p>
-<p align="center"><sub>Language share across public repositories</sub></p>
+<div align="center">
+  <table align="center">
+    <tr>
+      <td align="center" valign="middle">
+        <strong>Software</strong><br>
+        Python · Java · JavaScript · REST APIs · FastAPI · Git
+        <br><br>
+        <strong>AI &amp; data</strong><br>
+        LLM applications · RAG · LangChain · ChromaDB · Analytics · Statistics
+        <br><br>
+        <strong>Other</strong><br>
+        ROS 2 · Computer vision · Automation · User research with eye tracking
+      </td>
+      <td align="center" valign="middle">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs?username=CauaOdM&layout=pie&langs_count=5&card_width=320&hide_title=true&bg_color=0D1117&title_color=E50505&text_color=FFFFFF&hide_border=true" width="320" alt="Language distribution across public repositories" />
+        <br><sub>Public repository language share</sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ![Contribution Snake](https://raw.githubusercontent.com/CauaOdM/CauaOdM/output/github-contribution-grid-snake-dark.svg)
 
