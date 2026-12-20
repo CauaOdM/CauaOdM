@@ -22,9 +22,12 @@ Computer Engineering student at **Insper**, focused on software engineering, AI 
 
 **Other:** ROS 2, computer vision, automation, user research with eye tracking
 
-## Language breakdown
+## Languages
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs?username=CauaOdM&layout=pie&langs_count=6&bg_color=0D1117&title_color=E50505&text_color=FFFFFF&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=CauaOdM&layout=pie&langs_count=5&card_width=360&hide_title=true&bg_color=0D1117&title_color=E50505&text_color=FFFFFF&hide_border=true" width="360" alt="Language distribution across public repositories" />
+</p>
+<p align="center"><sub>Language share across public repositories</sub></p>
 
 ![Contribution Snake](https://raw.githubusercontent.com/CauaOdM/CauaOdM/output/github-contribution-grid-snake-dark.svg)
 
