@@ -16,11 +16,11 @@ Computer Engineering student at **Insper**, focused on software engineering, AI 
 
 ## Skills
 
-**Software:** Python, Java, JavaScript, REST APIs, Git
+**Software:** Python, Java, JavaScript, REST APIs, Fast API, Git
 
 **AI & data:** LLM applications, RAG, LangChain, ChromaDB, analytics, statistics
 
-**Other:** ROS 2, computer vision, automation, user research
+**Other:** ROS 2, computer vision, automation, user research with eye tracking
 
 ## Contribution activity
 
