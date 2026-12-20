@@ -22,9 +22,16 @@ Computer Engineering student at **Insper**, focused on software engineering, AI 
 
 **Other:** ROS 2, computer vision, automation, user research with eye tracking
 
+## Language breakdown
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs?username=CauaOdM&layout=pie&langs_count=6&bg_color=0D1117&title_color=E50505&text_color=FFFFFF&hide_border=true)
+
 ![Contribution Snake](https://raw.githubusercontent.com/CauaOdM/CauaOdM/output/github-contribution-grid-snake-dark.svg)
 
-[GitHub profile](https://github.com/CauaOdM)
-[LinkedIn](https://linkedin.com/in/cauasarraf).
+## Contact
+
+[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cauasarraf04@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/cauasarraf)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CauaOdM)
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:E50505,100:780018&height=80&section=footer)
