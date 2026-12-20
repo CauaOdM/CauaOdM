@@ -27,6 +27,42 @@ jobs:
             dist/github-contribution-grid-snake.svg?color_snake=%23E50505&color_dots=%23EBEDF0,%23FFD0D0,%23FF8080,%23E50505,%23780018
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23FF3030&color_dots=%23161B22,%23450000,%23780018,%23B50000,%23E50505
 
+      - name: Remove contribution progress bar
+        run: |
+          node <<'NODE'
+          const fs = require("node:fs");
+          const files = [
+            "dist/github-contribution-grid-snake.svg",
+            "dist/github-contribution-grid-snake-dark.svg",
+          ];
+
+          for (const file of files) {
+            let svg = fs.readFileSync(file, "utf8");
+            const root = svg.match(/<svg viewBox="([^"]+)" width="(\d+)" height="(\d+)"/);
+            const cellYs = [...svg.matchAll(/<rect class="c(?: [^"]*)?"[^>]*\by="(-?\d+(?:\.\d+)?)"/g)]
+              .map((match) => Number(match[1]));
+            const cellHeight = svg.match(/\.c\{[^}]*height:([\d.]+)px/);
+            const stackRects = svg.match(/<rect class="u u[^"]*"[^>]*\/>/g);
+
+            if (!root || cellYs.length === 0 || !cellHeight || !stackRects) {
+              throw new Error(`Unexpected snake SVG structure: ${file}`);
+            }
+
+            const viewBox = root[1].split(/\s+/);
+            const height = Math.ceil(
+              Math.max(...cellYs) + Number(cellHeight[1]) + 16 - Number(viewBox[1]),
+            );
+            const nextRoot = root[0]
+              .replace(`viewBox="${root[1]}"`, `viewBox="${viewBox.slice(0, 3).join(" ")} ${height}"`)
+              .replace(`height="${root[3]}"`, `height="${height}"`);
+
+            svg = svg
+              .replace(root[0], nextRoot)
+              .replace(/<rect class="u u[^"]*"[^>]*\/>/g, "");
+            fs.writeFileSync(file, svg);
+          }
+          NODE
+
       - name: Publish snake animation
         uses: crazy-max/ghaction-github-pages@v4
         with:

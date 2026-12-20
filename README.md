@@ -28,7 +28,7 @@ Computer Engineering student at **Insper**, focused on software engineering, AI 
   <table align="center">
     <tr>
       <td align="center" valign="middle">
-        <img src="https://github-readme-stats.vercel.app/api?username=CauaOdM&show_icons=true&include_all_commits=true&bg_color=0D1117&title_color=E50505&icon_color=E50505&text_color=FFFFFF&hide_border=true&card_width=380" width="380" alt="GitHub rank and contribution statistics" />
+        <img src="https://github-readme-stats.vercel.app/api?username=CauaOdM&show_icons=true&include_all_commits=true&hide=contribs&bg_color=0D1117&title_color=E50505&icon_color=E50505&text_color=FFFFFF&hide_border=true&card_width=380" width="380" alt="GitHub rank and contribution statistics" />
       </td>
       <td align="center" valign="middle">
         <img src="https://github-readme-stats.vercel.app/api/top-langs?username=CauaOdM&layout=pie&langs_count=5&card_width=380&hide_title=true&bg_color=0D1117&title_color=E50505&text_color=FFFFFF&hide_border=true" width="380" alt="Language distribution across public repositories" />
