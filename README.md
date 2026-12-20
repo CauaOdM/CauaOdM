@@ -38,7 +38,7 @@ Computer Engineering student at **Insper**, focused on software engineering, AI 
   <sub>Statistics are based on public GitHub activity.</sub>
 </div>
 
-![Contribution Snake](https://raw.githubusercontent.com/CauaOdM/CauaOdM/output/github-contribution-grid-snake-dark.svg?v=2)
+![Contribution Snake](https://raw.githubusercontent.com/CauaOdM/CauaOdM/output/github-contribution-grid-snake-dark-clean.svg)
 
 ## Contact
 
