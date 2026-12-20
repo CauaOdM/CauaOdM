@@ -242,7 +242,7 @@ I approach product development through three complementary perspectives:
 
 ## Contribution activity
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=CauaOdM&bg_color=0D1117&color=FFFFFF&line=E50505&point=FFFFFF&area=true&area_color=780018&hide_border=true&radius=10&custom_title=Contribution%20Activity)
+![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=CauaOdM&bg_color=0D1117&color=FFFFFF&line=E50505&point=FFFFFF&area=true&area_color=780018&hide_border=true&radius=10&custom_title=Contribution%20Activity)
 
 ### Contribution snake
 
