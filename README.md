@@ -22,12 +22,9 @@ Computer Engineering student at **Insper**, focused on software engineering, AI 
 
 **Other:** ROS 2, computer vision, automation, user research with eye tracking
 
-## Contribution activity
-
-![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=CauaOdM&bg_color=0D1117&color=FFFFFF&line=E50505&point=FFFFFF&area=true&area_color=780018&hide_border=true&radius=10&custom_title=Contribution%20Activity)
-
 ![Contribution Snake](https://raw.githubusercontent.com/CauaOdM/CauaOdM/output/github-contribution-grid-snake-dark.svg)
 
 [GitHub profile](https://github.com/CauaOdM)
+[LinkedIn](https://linkedin.com/in/cauasarraf).
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:E50505,100:780018&height=80&section=footer)
